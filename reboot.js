@@ -3,7 +3,7 @@ const numBlocks = 20;
 
 for (let i = 0; i < numBlocks; i++) {
     const block = document.createElement('div');
-    block.classList.add("bg.block");
+    block.classList.add("bg-block");
     block.style.left = `${Math.random() * 100}vw`;
     block.style.top = `${Math.random() * 100}vh`;
     block.style.animationDuration = `${5 + Math.random() * 10}s`;
